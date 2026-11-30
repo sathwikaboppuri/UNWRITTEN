@@ -1,0 +1,16 @@
+{
+  "name": "unwritten",
+  "version": "1.0.0",
+  "private": true,
+  "description": "UNWRITTEN — Meet the lives you haven't lived. Voice-first alternate-life exploration platform.",
+  "scripts": {
+    "dev": "concurrently -k -n SERVER,CLIENT -c magenta,cyan \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "build": "npm --prefix server run build && npm --prefix client run build",
+    "start": "npm --prefix server run start",
+    "typecheck": "npm --prefix server run typecheck && npm --prefix client run typecheck",
+    "test": "npm --prefix server run test"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
