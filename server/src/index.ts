@@ -3,7 +3,7 @@ import path from 'node:path';
 import cookieParser from 'cookie-parser';
 import cors from 'cors';
 import express from 'express';
-import helmet from 'helmet';
+import helmet from 'helmet/module';
 import { config } from './config.js';
 import { getDb } from './db/database.js';
 import { authRouter } from './routes/auth.js';
